@@ -1,0 +1,692 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: x4zNXLGsFQ2XG2ukPmJoSghUub7tAPjTzKeZPFKSfOM=
+
+Name: DebugProbesKt.bin
+SHA-256-Digest: FYoZ65SqLz4vRZ22nuECdsc7lF3Wxfj8Ijzy2F4rXjM=
+
+Name: META-INF/androidx.activity_activity.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.annotation_annotation-experimental.version
+SHA-256-Digest: ZNI/hY71Gw+Zbklm1OJ8A3G0N+LSeHiQsfetItTsVmM=
+
+Name: META-INF/androidx.arch.core_core-runtime.version
+SHA-256-Digest: yJuHwmLp1f/SDnOqx0oXcq3Mn1ohaCzDOtz1CG5f71w=
+
+Name: META-INF/androidx.core_core.version
+SHA-256-Digest: MPRhE4OqMKFXU3ifQO/96BMy8vhxTm07KUC/D8RZI3c=
+
+Name: META-INF/androidx.customview_customview.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.exifinterface_exifinterface.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.fragment_fragment.version
+SHA-256-Digest: FXXhr0qV8S9wtO5qatzoFglT2T6hfcJhG5CIPMw607g=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata-core.version
+SHA-256-Digest: yJuHwmLp1f/SDnOqx0oXcq3Mn1ohaCzDOtz1CG5f71w=
+
+Name: META-INF/androidx.lifecycle_lifecycle-livedata.version
+SHA-256-Digest: yJuHwmLp1f/SDnOqx0oXcq3Mn1ohaCzDOtz1CG5f71w=
+
+Name: META-INF/androidx.lifecycle_lifecycle-runtime.version
+SHA-256-Digest: rYZQvJBX2d/YCZYbadutZAwojYCfpEQ31E2D07EYyCE=
+
+Name: META-INF/androidx.lifecycle_lifecycle-service.version
+SHA-256-Digest: yJuHwmLp1f/SDnOqx0oXcq3Mn1ohaCzDOtz1CG5f71w=
+
+Name: META-INF/androidx.lifecycle_lifecycle-viewmodel.version
+SHA-256-Digest: yJuHwmLp1f/SDnOqx0oXcq3Mn1ohaCzDOtz1CG5f71w=
+
+Name: META-INF/androidx.loader_loader.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.room_room-runtime.version
+SHA-256-Digest: cy9k2HT5B4jAGZsMGb/Zs7ZDbhQBFOU+RigyUy10xhw=
+
+Name: META-INF/androidx.savedstate_savedstate.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.sqlite_sqlite-framework.version
+SHA-256-Digest: pCyvSlS7vieqRbbvvGNWxeKZsZdj5yi2zbcgGwLrvjY=
+
+Name: META-INF/androidx.sqlite_sqlite.version
+SHA-256-Digest: pCyvSlS7vieqRbbvvGNWxeKZsZdj5yi2zbcgGwLrvjY=
+
+Name: META-INF/androidx.startup_startup-runtime.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.tracing_tracing.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.versionedparcelable_versionedparcelable.versio
+ n
+SHA-256-Digest: zFL2eISLgUNzdXtGA4O/YZYOSUPCA3Na3eCjULPlCYk=
+
+Name: META-INF/androidx.viewpager_viewpager.version
+SHA-256-Digest: WYVJhIUxBN9cNT4vaBoV/HkkdC+aLkaMKa8kjc5FzgM=
+
+Name: META-INF/androidx.window_window-java.version
+SHA-256-Digest: DkvW3tg1gEfGKKAz/CVvninEaNQmZjnh1VLN0J4cAgg=
+
+Name: META-INF/androidx.window_window.version
+SHA-256-Digest: DkvW3tg1gEfGKKAz/CVvninEaNQmZjnh1VLN0J4cAgg=
+
+Name: META-INF/androidx.work_work-runtime-ktx.version
+SHA-256-Digest: yUthAbgu+/JNqAeVhARhOtm9fs/YdfWW+ChvqWOOSqU=
+
+Name: META-INF/androidx.work_work-runtime.version
+SHA-256-Digest: yUthAbgu+/JNqAeVhARhOtm9fs/YdfWW+ChvqWOOSqU=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: Y9a0mKIrJP9ygajC+nXOu9HRrHGFilTiRYHA5x3cZRs=
+
+Name: META-INF/kotlinx_coroutines_android.version
+SHA-256-Digest: TyMv+k8z1iJ7b0kqeFej+z6o6g+Ksdif5mchEyYmKko=
+
+Name: META-INF/kotlinx_coroutines_core.version
+SHA-256-Digest: TyMv+k8z1iJ7b0kqeFej+z6o6g+Ksdif5mchEyYmKko=
+
+Name: META-INF/services/h6.b1
+SHA-256-Digest: p/gp3SEbeEtlWq89k8vJ9DQ4RSwlPPt2y32MlMBWylk=
+
+Name: META-INF/services/h6.s0
+SHA-256-Digest: 8iHOEc8ccv2ZzpcQSlaWG3rgz06f6WdIGW9+GRy0S5E=
+
+Name: META-INF/services/h6.w0
+SHA-256-Digest: oOLPOsX0gbdYH90yY4NFyp8kgFFVKZb0KV2Wn0j+YPU=
+
+Name: META-INF/services/j7.d0
+SHA-256-Digest: bL9DA+pL0X1kUldSCCh0Th9vjBaiLv8OEvtfDrBBoBw=
+
+Name: META-INF/services/kotlinx.coroutines.internal.r
+SHA-256-Digest: r9tZi8MLQLb8jJxq6KZlBD0s2wyXdXFoRAikQrG7dHg=
+
+Name: assets/flutter_assets/AssetManifest.json
+SHA-256-Digest: mJ+qNAvODIB5doVbdMp0F4wlJaMwOjFBwkmrbDYj8a4=
+
+Name: assets/flutter_assets/FontManifest.json
+SHA-256-Digest: zX4DZFvESy3Ue3y2JvUcTsv1Whl6t3JBYotHrBZfviE=
+
+Name: assets/flutter_assets/NOTICES.Z
+SHA-256-Digest: tOJQZi0ZS0HMDrXupu//969sfuOE55VOL31JCFv8/Fk=
+
+Name: assets/flutter_assets/assets/face_overlay.png
+SHA-256-Digest: zGhgdJMB2YoTx96PoZShcMpXsPrIhpiziMiRlLBWlWQ=
+
+Name: assets/flutter_assets/assets/face_overlay_2.png
+SHA-256-Digest: hO2vLPxxmGw0S9bvVbTHeVP1SE+ln0Gfc4lzDsm8n4E=
+
+Name: assets/flutter_assets/assets/ic_account.png
+SHA-256-Digest: Aw377Ir2m6r8lnDflrb4YFyIpUoCBs16YEbhREW1t3s=
+
+Name: assets/flutter_assets/assets/icon_tap.png
+SHA-256-Digest: kcUVLM1jYolemUVO6sIZ62MDCVzM8EFXtDtu+VNX9h4=
+
+Name: assets/flutter_assets/assets/lottie/search.json
+SHA-256-Digest: cyfhD0YOecD51mzoExBcs4AzYQ3OmOf1OLOakgITB8s=
+
+Name: assets/flutter_assets/assets/lottie/setting.json
+SHA-256-Digest: x5TPioWBNuwFtwk+dshNSYSQyT9DHc0A6JzAH17TBZE=
+
+Name: assets/flutter_assets/assets/mobilefacenet.tflite
+SHA-256-Digest: vkvHz8U/e8M20PKLGrklNfYYyROkIraDIQdQ9rU1SFQ=
+
+Name: assets/flutter_assets/assets/pimpinan.png
+SHA-256-Digest: ghihjqmxcpkgAGg8PCeJqGrQ6R+zp9vvJn4BVMQxbFs=
+
+Name: assets/flutter_assets/assets/sikap_logo.png
+SHA-256-Digest: DWZ/DcE0DLEflV+C55fYZEIjSkomMmOw1dCDQJFloNk=
+
+Name: assets/flutter_assets/assets/sikap_logo_2.png
+SHA-256-Digest: fsEqw73SznIAMltsCF6hBXfuZmgB459eKBD1kfk1SF0=
+
+Name: assets/flutter_assets/assets/sikap_logo_2_no_alpha.png
+SHA-256-Digest: bnxps/lqM+H2n7Sj0wEgG93exSBW0dMlUm2k9+FUlfU=
+
+Name: assets/flutter_assets/assets/sikap_logo_no_alpha.png
+SHA-256-Digest: ReLT017SEpEbbRPNxS0LvA/52TrZuovHFM+BlIwSZKU=
+
+Name: assets/flutter_assets/fonts/MaterialIcons-Regular.otf
+SHA-256-Digest: ZuJgsp6lpYRJwpg69dQDx2r3nQRZBJVG8AJzh3/biZ4=
+
+Name: assets/flutter_assets/packages/cupertino_icons/assets/CupertinoI
+ cons.ttf
+SHA-256-Digest: x6NX+tjyECiQtyzbbjyY8U2zoZ7GDbJtE+T+k/dzgI0=
+
+Name: assets/flutter_assets/shaders/ink_sparkle.frag
+SHA-256-Digest: oWdLMcDHAp8GKPiTn6XC2DShjiTbcg2DOzl7hPgwhds=
+
+Name: assets/models_bundled/BCLjoy_200.emd
+SHA-256-Digest: 8A8lZEpijnOMFV9JPQcq8UPyU8v5nwi/SCnL5dT0NRw=
+
+Name: assets/models_bundled/BCLlefteyeclosed_200.emd
+SHA-256-Digest: 0xIT5PJf+LIXgeeG/YnO3lkX75s/vlC99V1IOvE27e0=
+
+Name: assets/models_bundled/BCLrighteyeclosed_200.emd
+SHA-256-Digest: Y8oL2DjlGXdImtrbgKC+AWxaoLe2kPvDiaBkWqzP5P8=
+
+Name: assets/models_bundled/LMprec_600.emd
+SHA-256-Digest: DtXIUoL5QNFKVyOmwK8F+cKr1Okww8TwvloHI203QRE=
+
+Name: assets/models_bundled/MFT_fssd_accgray.pb
+SHA-256-Digest: 8K2wTXshtNmImTKmLw7/En7tsn0vhTQqkBRBU8oLgbE=
+
+Name: assets/models_bundled/MFT_fssd_fastgray.pb
+SHA-256-Digest: CUNCXfGzUODFinvmaL4flC6sM4wZjhpPFoWco+Eif0U=
+
+Name: assets/models_bundled/blazeface.tfl
+SHA-256-Digest: TyXMFC6WtfIbMjbSFmwuZikgaB8dI5QtJRDpjIr27Nw=
+
+Name: assets/models_bundled/contours.tfl
+SHA-256-Digest: hBYLwMSnSVF+Yvk8ssaKuP9J3lcfcOttFgJUypoHicA=
+
+Name: assets/models_bundled/fssd_25_8bit_gray_v2.tflite
+SHA-256-Digest: V9wfKjucDF2UnyHoZ2fSvzGfELCSgcBABdgv73yXL70=
+
+Name: assets/models_bundled/fssd_25_8bit_v2.tflite
+SHA-256-Digest: 2KuukbDgr1JXPDjLsKOeNJBdSjbP5UrVmi/pg1HH87Q=
+
+Name: assets/models_bundled/fssd_anchors_v2.pb
+SHA-256-Digest: dRbtRsBKsPuFA1ezBsTFfxCvb4rkTWg2MY57hy/CH/Y=
+
+Name: assets/models_bundled/fssd_anchors_v5.pb
+SHA-256-Digest: U5DKtrSR6zJ0t6yqaOO8tiPrLH+fzN4cl6hYvvuuEQo=
+
+Name: assets/models_bundled/fssd_medium_8bit_gray_v5.tflite
+SHA-256-Digest: 8FkIdP06AGy3hTeWpSF7yPG3EtyQSuemgJV/8oRhk3I=
+
+Name: assets/models_bundled/fssd_medium_8bit_v5.tflite
+SHA-256-Digest: ri+njilEFDjhYQS4FVImYK+xOev2g+UWcsrfiNYIn/g=
+
+Name: classes.dex
+SHA-256-Digest: Ci2XX7+R3jbcJXemng8rmhULPHoLyz+fPx+GNmHHSC4=
+
+Name: common.properties
+SHA-256-Digest: XaW5dcW3a+rWdRw5IrdJIyNyt4x7QoVVU4ciEXNK84Y=
+
+Name: face-detection.properties
+SHA-256-Digest: 4rSXXmxcLBdZUIZHsOSYq5xXJFp1gPNs6KhlChIJPB0=
+
+Name: firebase-annotations.properties
+SHA-256-Digest: Cpr2lPCpeeCeM74hxkKMzrImDQyFp1zTdLqfuZc4PeM=
+
+Name: firebase-appcheck-safetynet.properties
+SHA-256-Digest: jhhJti8aKOd403hZYL5J7D8ZsMhfvKiE4Kt+iU0VYg8=
+
+Name: firebase-auth-interop.properties
+SHA-256-Digest: F37pJs+0YpZU7IfULwmYgZd3wA/yhWHCsTLAhDsWitw=
+
+Name: firebase-components.properties
+SHA-256-Digest: ZPXpOWwySUvIfo7EJD2XBOdd8XmAzZlfnqdKcj4vCCc=
+
+Name: firebase-database-collection.properties
+SHA-256-Digest: DEddV+CaoiiRZw5qggNKIeQW2cHlA7nG5Mvyy2v/Dn8=
+
+Name: firebase-encoders-json.properties
+SHA-256-Digest: K7df1M6x3ij/fEJtcLL/+eTQ304Gof87z65JZ8Ypt+E=
+
+Name: firebase-encoders.properties
+SHA-256-Digest: UnQ45SbnvvtsBNw5T042gkoRAZx9bWh8J3KkNdIsDp8=
+
+Name: google/apphosting/datastore/testing/datastore_test_trace.proto
+SHA-256-Digest: 6oEOK7EuMgptVUTym+zjSvxFmZ3D6/Y4Uz0G5maK+CM=
+
+Name: google/firebase/firestore/proto/bundle.proto
+SHA-256-Digest: BOhrvNC+M31tOboVhSst28AOupe2TGTtxR29KuPGL7U=
+
+Name: google/firebase/firestore/proto/maybe_document.proto
+SHA-256-Digest: O+fpasj1m/UWGCp3qXAALOaUXkv3jDmizeUqocstqDY=
+
+Name: google/firebase/firestore/proto/mutation.proto
+SHA-256-Digest: BgFHbonEvqxy4t/KJPTZEajWwTeN192gg9wORtKP3lg=
+
+Name: google/firebase/firestore/proto/target.proto
+SHA-256-Digest: N3lhga12j+UkGHlxn/FhebuAtgdZ3poLlxVshDivNyE=
+
+Name: google/firestore/admin/index.proto
+SHA-256-Digest: riDJJ3GVuxq4zV0j9JOfeMJ1rrh+Gctj6em2as1qjDc=
+
+Name: google/firestore/v1/aggregation_result.proto
+SHA-256-Digest: /GWPd6BIZlXr9b0owMe1gzsA2mJhvRRYQgJFP9hA95k=
+
+Name: google/firestore/v1/common.proto
+SHA-256-Digest: LkMkbm32PWxM/WSSeVzgMcuPyozhBZ3kQs+kgrFfnVA=
+
+Name: google/firestore/v1/document.proto
+SHA-256-Digest: glYumXMQWjliOiMkkQG/T27BqgV5XkKPBfWyTgZPL/g=
+
+Name: google/firestore/v1/firestore.proto
+SHA-256-Digest: XMzi/vfXV7vq4gh3UkEQKkUmH2h0j/UB4O2pUxnullQ=
+
+Name: google/firestore/v1/query.proto
+SHA-256-Digest: z0AlKWIP3I5XmyivTze4GgmLij6AFOgg5hs7GCCK0gQ=
+
+Name: google/firestore/v1/write.proto
+SHA-256-Digest: St7gBJGKMUkPu5oGomZoM6ez6lCSxvaE1i5pfiAN0Xk=
+
+Name: google/protobuf/any.proto
+SHA-256-Digest: GqgM+Q3b04C3OxQiuuUddtmbgqTN8LGD8hqAL3Kq/os=
+
+Name: google/protobuf/api.proto
+SHA-256-Digest: TQUO1hcrIHFwIvCB4m3aqp5TTFj8e0zx6IveYuvtPJs=
+
+Name: google/protobuf/duration.proto
+SHA-256-Digest: CZBHCX6P5zZXtJ72evkUp6aGrGFU+dhyiCcItes9sEw=
+
+Name: google/protobuf/empty.proto
+SHA-256-Digest: xtDIrz0mBHp/Nxe+tD9wMvWv5xwMG5FizUoaNjYp8nM=
+
+Name: google/protobuf/field_mask.proto
+SHA-256-Digest: 7XjoHT8WYYlktlaSoC0inaZZG77G6vwu5PBS6szyW4o=
+
+Name: google/protobuf/source_context.proto
+SHA-256-Digest: KDd2Cfsd81KT1jcRLLV0h5RlqYfZQ81ebI/riEVDh5M=
+
+Name: google/protobuf/struct.proto
+SHA-256-Digest: 2jrpQxTgMLxoh6VrDwobn5cxVY/sfGjpnt1A4V6A91g=
+
+Name: google/protobuf/timestamp.proto
+SHA-256-Digest: lIlGLL1O/3wBPRDeWWvjjaEIfHgk6jQ1dmm8Ib9cCAA=
+
+Name: google/protobuf/type.proto
+SHA-256-Digest: GOTgM13Wpc0NUlMNgYSWyVStlaabME8cgQPXssotUJo=
+
+Name: google/protobuf/wrappers.proto
+SHA-256-Digest: AgyId26BRkfaE8HNVnUDGj/9NbAW5k9yHF4GbTddT0M=
+
+Name: image.properties
+SHA-256-Digest: 8VLePheR3O7PQIKR5YlngFmy+dM9dI2sNLHIfFc4wGA=
+
+Name: integrity.properties
+SHA-256-Digest: kvLPwktdVo0k1/W4zsz0Gy1YWMhJ64ysjZ46/CT+Tz0=
+
+Name: kotlin-tooling-metadata.json
+SHA-256-Digest: NXokUR88aqPNURrPonzQH2+zahfU6/ETr/3tUcxEDLk=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: 98k+cGfKErqbPZTG5UDkwjy2/djJr/cEtVPKumUPw1c=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: U5uFwkA/bvBjgWGtmd97ESVkEulBEzXtLqOTGj79fHY=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: WabWMrip9duibyponDhl4ZU1HffDwIqhZp/g35+euIM=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: x2two9sezL5C6pGlNmfXZh7fxhVAnT1uV0tYQ7HioF4=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: YSuikU4o4ziQCK4Y71hdATP/iW56DZKU9HGXZikpBT4=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: tZwbWppJHfeZ7uICrZGTdgCb1Pgi1+n895wgs1BQOFI=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: 8AIcphQmJQ1rF+dt1fcyxZCM9n3K8zsEKaPq17GJQ4Y=
+
+Name: lib/arm64-v8a/libapp.so
+SHA-256-Digest: ialJLo2zNdrDy1gvW4jbmAfgavJTyEoKYVUgb2QnyEM=
+
+Name: lib/arm64-v8a/libface_detector_v2_jni.so
+SHA-256-Digest: ZUkZDkvMJcJNCwEJ24qfHfsz4eklS8KyGEY+J+P1GKQ=
+
+Name: lib/arm64-v8a/libflutter.so
+SHA-256-Digest: cxxmNsADVxMUeqipjZNyVACyOWPJScGIsEi6y3PaK9w=
+
+Name: lib/arm64-v8a/libtensorflowlite_c.so
+SHA-256-Digest: 5r8p6r+3D1Mq16ieM9oJ+0/Ubt4GBHXY6x6K61I6zsw=
+
+Name: lib/arm64-v8a/libtoolChecker.so
+SHA-256-Digest: kQdou+bxoAMG28elL099/hiAk9QDOMi0pFJcLMvpXcc=
+
+Name: lib/armeabi-v7a/libapp.so
+SHA-256-Digest: hWj7jBy7n+xH7CLMjaVhEqRJ/l0wX4CQN769XEyg/W0=
+
+Name: lib/armeabi-v7a/libface_detector_v2_jni.so
+SHA-256-Digest: Tsu94on7vknBIb/P2/YOQqRCjWRRmcueigh9h7N/B40=
+
+Name: lib/armeabi-v7a/libflutter.so
+SHA-256-Digest: bd9LjeU2Quq1fVPPHmS+cTU32i06IozgEKAwyKihc/o=
+
+Name: lib/armeabi-v7a/libtensorflowlite_c.so
+SHA-256-Digest: j1EjkdEM5utKvhmfAUPMdD8BHzDKKQ3qZszDKVkCGd4=
+
+Name: lib/armeabi-v7a/libtoolChecker.so
+SHA-256-Digest: UY5uhxfARrpW9SqCby87WgkG1Z+BrhLzFBTU1OsMoeA=
+
+Name: lib/x86/libface_detector_v2_jni.so
+SHA-256-Digest: Afn1yurWffBAku3BlwZNDudmZuWRgIFx1Gu/zs6lU+w=
+
+Name: lib/x86/libtensorflowlite_c.so
+SHA-256-Digest: ynMx5bZ3aO4KPzEeaVLYDBt8i7oU5i7wtvoMd05Gm1o=
+
+Name: lib/x86/libtoolChecker.so
+SHA-256-Digest: PjBlpPHBjeq5+7zzfeRINJJEAgz6WPg6xp+r7t7EAlQ=
+
+Name: lib/x86_64/libapp.so
+SHA-256-Digest: ohgkFlGnvzwPhf0rCvnTuqntZecyDmX6I8N042Yp+hA=
+
+Name: lib/x86_64/libface_detector_v2_jni.so
+SHA-256-Digest: y9skez1eSlGqmVBlsWqAtpOUxejzD7BJdOmr2/R2Ahk=
+
+Name: lib/x86_64/libflutter.so
+SHA-256-Digest: ZpinWETGqQkqQJZUg5K49ZqEVN1XngDpoWitaXBzu4g=
+
+Name: lib/x86_64/libtensorflowlite_c.so
+SHA-256-Digest: DYYLbDCoi/2KzmTPNQfOpFopwui5RWlDsOiVBkEsOxY=
+
+Name: lib/x86_64/libtoolChecker.so
+SHA-256-Digest: snoBX1qzaSbxF/xrnkvY6viUBdTSdT/nP+0t93qex4I=
+
+Name: play-services-base.properties
+SHA-256-Digest: SMtOIqf/FLmlquaR8xGdcvtj8X/x5Ce08RhBeza7sIs=
+
+Name: play-services-basement.properties
+SHA-256-Digest: 2XNR9zoBsDlIh5CiDFUKCYX+1s5q8l+9FFU7bXeIxuA=
+
+Name: play-services-location.properties
+SHA-256-Digest: kzmHMT8YuWZV/9P3IMvbJOvOCu2QCbQqvgyVQdB6nh0=
+
+Name: play-services-mlkit-face-detection.properties
+SHA-256-Digest: keU73VklrZG7a+shevHWd3Olnavv57fEUX9GVFEvusw=
+
+Name: play-services-safetynet.properties
+SHA-256-Digest: JE1PELu39t7w1SRfd7PGDuDmC1wehyKLcXRpKAuz414=
+
+Name: play-services-tasks.properties
+SHA-256-Digest: t4jg4EjhQdf0JFA7Ne+w7r0HGu9VeycEwu6Fkggp7vU=
+
+Name: protolite-well-known-types.properties
+SHA-256-Digest: f4DM68Bk1sjaEvYoCzkT0Xdwd0SbpwXljebEpSN1jnI=
+
+Name: res/color/common_google_signin_btn_text_dark.xml
+SHA-256-Digest: GI0TjZvx6pgTE+XlIZ5oZOz8dUCAl/QzlPd/d740dso=
+
+Name: res/color/common_google_signin_btn_text_light.xml
+SHA-256-Digest: i/pyLsJJTH1i2Nf4XgXWH97EhaeHHrLeJKzhHUlG7i8=
+
+Name: res/color/common_google_signin_btn_tint.xml
+SHA-256-Digest: HKQ9zYZH8ogT0Kt6ve/P07fDjzyaIgcQoIpejmWYvB8=
+
+Name: res/drawable-hdpi-v4/common_full_open_on_phone.png
+SHA-256-Digest: 6OL+z78RHMXvZdu2xzlaWuFqaPfgkic40MgCsm6Gbkk=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_dark_normal_b
+ ackground.9.png
+SHA-256-Digest: mGVhkZZiSjy6MqNrARE1ev6jFI8SMiG6jHJlvGgauKk=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_icon_light_normal_
+ background.9.png
+SHA-256-Digest: lKC2NjoJ1Gaj3DciN5qzZ9n/c6IboP8sW6tsMKpfizg=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_dark_normal_b
+ ackground.9.png
+SHA-256-Digest: 1m9wYcJ0sbb4UkmTNnr5AnN935GH2wzI2RqMZK2blEo=
+
+Name: res/drawable-hdpi-v4/common_google_signin_btn_text_light_normal_
+ background.9.png
+SHA-256-Digest: 3JoK4SVJHM2slbV7Xu5AYO/RkSlOFxyONp19DsOrImg=
+
+Name: res/drawable-hdpi-v4/googleg_disabled_color_18.png
+SHA-256-Digest: 9zUICQ0+a7w+Obp2jnGFWq1S7KqszaZ21DoYYAEMxVc=
+
+Name: res/drawable-hdpi-v4/googleg_standard_color_18.png
+SHA-256-Digest: 8iH5YqYslUoRsXNOljH8hTHjS+5VdmX+qGSqQ4biXjk=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: IfC1UoC+ELGHzv+O3vSlpwR2g+bp/PR95BCqODn0EJQ=
+
+Name: res/drawable-hdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: Qq7gsDiD6U315UM0ijl9EwLBuCIYlYcag7gYmfWpZHs=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: DGMox7JCBXCn7DizvrO6yaKdiVrBq3I5MVq6cmZBhZM=
+
+Name: res/drawable-hdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: GLMo2AF+Z31arT29ZrrjVrXKyXjG8GcJOOpkjlHQ62Y=
+
+Name: res/drawable-hdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: hDDsAD4APz8roveNSP0VDiVAdmflMOguh6fUhBwP1nY=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_dark_normal_b
+ ackground.9.png
+SHA-256-Digest: cb/XdrIbEQLybjGg9txl1A3iy65lDHUoJB1c3BfqyZE=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_icon_light_normal_
+ background.9.png
+SHA-256-Digest: d9jMVEc2Dvujs/Flm+qWgOzL5H4qqgdCTVYvDlyK+Ck=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_dark_normal_b
+ ackground.9.png
+SHA-256-Digest: ljXasPPAsFV/NTXZZVeE9oEw21fOOSCuaMLUyrTt014=
+
+Name: res/drawable-mdpi-v4/common_google_signin_btn_text_light_normal_
+ background.9.png
+SHA-256-Digest: CKQWra1sDpvs4yOGdKdrJLusLOlcHP/KgXs8Z1rGn2s=
+
+Name: res/drawable-mdpi-v4/googleg_disabled_color_18.png
+SHA-256-Digest: fB4WKclfsmA/veq5Oo+/MLnIC+Ee9IPUl/iojo9nvWs=
+
+Name: res/drawable-mdpi-v4/googleg_standard_color_18.png
+SHA-256-Digest: eIo7lHLppG4ba2jZGM0VcZFLcy6TqrAU138gvlN06d4=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: L3+9oLpuU+mkfi/A4k4yxEfGE6WAjC1ihdxlHoOgetc=
+
+Name: res/drawable-mdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: 4Xdh7SgO3ZPXFBvVBLcPnp4VqGUiiNnmMzv0zpZO+EQ=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: qGdqF5OsgxD/sSmGIy32bfCS0pwkKu7cK3NVbAENONw=
+
+Name: res/drawable-mdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: mcFNaFW4viltWAF9N1G43IScR7bR2Aq2FP+QdQgORhs=
+
+Name: res/drawable-mdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: DXc+YsdWQiMTJihGx4flj2fg7ofkXhrplCAC6BbEy54=
+
+Name: res/drawable-v21/launch_background.xml
+SHA-256-Digest: oIF6+/UFzdXDmHGhGDxwFqx31nAsoyZCyKHkE90I4oo=
+
+Name: res/drawable-v21/notification_action_background.xml
+SHA-256-Digest: J11sSDemFccVcV20vFoSa8tsulnhISmls7B+9j43U2I=
+
+Name: res/drawable-xhdpi-v4/common_full_open_on_phone.png
+SHA-256-Digest: 6BbcCZj07pDXtjDxfhb8wuctkQeMUxWtqsS8LaTCJtc=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_dark_normal_
+ background.9.png
+SHA-256-Digest: nWLT6r76+J5gGNOQLMjEu4iKiJHZY53tqPtYumD+GCI=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_icon_light_normal
+ _background.9.png
+SHA-256-Digest: 9ivyHRUqJ2ro2aDWKZfxLGDWTsgS/Zc/9g4yld7uNLQ=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_dark_normal_
+ background.9.png
+SHA-256-Digest: /LRBak9fW01yhU2RciKJeJswu1Ysbw9Xl1gYq1VcyAk=
+
+Name: res/drawable-xhdpi-v4/common_google_signin_btn_text_light_normal
+ _background.9.png
+SHA-256-Digest: CSvzMwgOKz7OYxR+oV5qwEkVlowBDlw/hfjLZQ1h7Lc=
+
+Name: res/drawable-xhdpi-v4/googleg_disabled_color_18.png
+SHA-256-Digest: YINSMDKrXfnmy4Lk/z1Ir3c4kAoumyPZkb6qLrp4Yuk=
+
+Name: res/drawable-xhdpi-v4/googleg_standard_color_18.png
+SHA-256-Digest: kMRGdVJeKQMy99umrbl8evO4KZ5Wz1IR6JPQ4d7EFUc=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_normal.9.png
+SHA-256-Digest: PgmvohxFNywDVZjAF8j7QFptZ45suE3IV1gcs7QOSC0=
+
+Name: res/drawable-xhdpi-v4/notification_bg_low_pressed.9.png
+SHA-256-Digest: IDQyIvn3ndVlw6IkhJTUUucIIKwcQ3Fzw4ut1F+WKv0=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal.9.png
+SHA-256-Digest: VZv3g9dlwCM46XlSvcnGaJx/+ZCQuMmBM2kRjaiwgPA=
+
+Name: res/drawable-xhdpi-v4/notification_bg_normal_pressed.9.png
+SHA-256-Digest: 0nr0NRAcpMvsDIQL0waHkYzTnrg6qxSHQghVYjpFmYs=
+
+Name: res/drawable-xhdpi-v4/notify_panel_notification_icon_bg.png
+SHA-256-Digest: tE7to016Upwv5VcZ6wmPopcHyqkdGN4Gp6d11ua8+XM=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_dark_normal
+ _background.9.png
+SHA-256-Digest: vgNpPEfTxNRGbxSmlerM0hC2HpHYCMDEpG1vAhtZgng=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_icon_light_norma
+ l_background.9.png
+SHA-256-Digest: cfFKGCdfhnj9nwwcCv/EAKl1oLgVuC7Kc0W2quz5eO4=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_dark_normal
+ _background.9.png
+SHA-256-Digest: QqG5O6OA7rqdSZWC35gaU1+HKvI0rWYAZ1//N0WTBuU=
+
+Name: res/drawable-xxhdpi-v4/common_google_signin_btn_text_light_norma
+ l_background.9.png
+SHA-256-Digest: ViSihK34pejnwlYFJOsF1+6X0JqcLb46dqhAdmAVrjA=
+
+Name: res/drawable-xxhdpi-v4/googleg_disabled_color_18.png
+SHA-256-Digest: XbOrTTAGO16PpjrimT+D79CvcdZSazoUaPnjv4ka9Yc=
+
+Name: res/drawable-xxhdpi-v4/googleg_standard_color_18.png
+SHA-256-Digest: VJqBzad2dphA838YTTTrZz/55cBnHGcXKBjpEnN1Pho=
+
+Name: res/drawable/common_google_signin_btn_icon_dark.xml
+SHA-256-Digest: eztJN6EfLTim0bFVyY1Sufvx3LCmD/McFIBH2MVQqVU=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_focused.xml
+SHA-256-Digest: B+wr3IFdWxT8XyldtDzegmNu+wsWklvXO3pjxZZH+JY=
+
+Name: res/drawable/common_google_signin_btn_icon_dark_normal.xml
+SHA-256-Digest: JENAEzgPvdjw3jJ39m0kn6nh0RUCiizA1ltz6ImAbHw=
+
+Name: res/drawable/common_google_signin_btn_icon_disabled.xml
+SHA-256-Digest: M1oTn3AvF28Yb3dhuwIBml1vVlailWN7e9HycCcVDQo=
+
+Name: res/drawable/common_google_signin_btn_icon_light.xml
+SHA-256-Digest: wl4n6Bjpc9Nh7aKCEbTyNq3r5H5mEkgJi/VvzUAA/iI=
+
+Name: res/drawable/common_google_signin_btn_icon_light_focused.xml
+SHA-256-Digest: I0DPx82ihJFYvT46LZXeB4sh4xh9Z/reAlQ2FESPxkQ=
+
+Name: res/drawable/common_google_signin_btn_icon_light_normal.xml
+SHA-256-Digest: uNqUXK8IoRYdCc9TnnLJehis751VZ4q+GXfw8TKV+LA=
+
+Name: res/drawable/common_google_signin_btn_text_dark.xml
+SHA-256-Digest: BFNr2AIKm9V7N6FcCpcGDt7cK0qbcQ71NHB0bmZ5XXI=
+
+Name: res/drawable/common_google_signin_btn_text_dark_focused.xml
+SHA-256-Digest: vCo6TydwNqXGNgqqpbK12YGY2VcZ81UdHrBbjYNLEoU=
+
+Name: res/drawable/common_google_signin_btn_text_dark_normal.xml
+SHA-256-Digest: hzE/SP4tN+POfkoyncu3ZWRKWuQwPfOU8S/ZqBFExGY=
+
+Name: res/drawable/common_google_signin_btn_text_disabled.xml
+SHA-256-Digest: PXS15f5RukBWsxcnD65tF6ufaMSkD+3B6wcXo+acAg4=
+
+Name: res/drawable/common_google_signin_btn_text_light.xml
+SHA-256-Digest: XslJs4y0JwKAbbSpbJ8/7gDB1hAie9iGwM7edDdPdYU=
+
+Name: res/drawable/common_google_signin_btn_text_light_focused.xml
+SHA-256-Digest: mnr3aw/OQw52jASRdRNZbjJfQrfjVsoMjneuBEnGoKY=
+
+Name: res/drawable/common_google_signin_btn_text_light_normal.xml
+SHA-256-Digest: B8KvgUhsre9RYJarmUlmp5jW5V0VIxWsgmSK45tHiJk=
+
+Name: res/drawable/notification_bg.xml
+SHA-256-Digest: Tx464gvZKzK909Go5msLFkrUIt+6rgK3G1pj6zElBcQ=
+
+Name: res/drawable/notification_bg_low.xml
+SHA-256-Digest: n6j+jPajumJjWR+fCGN9cpCoHFmyeubGi/pJVSIVckk=
+
+Name: res/drawable/notification_icon_background.xml
+SHA-256-Digest: Rzjpq31/vqqVaLMsK1jpN7PVFnZ/rU6urh1cVgSko+A=
+
+Name: res/drawable/notification_tile_bg.xml
+SHA-256-Digest: 63wDNCooB3HDaad3g+L3m6hXK7uPRHvLljiS6klQ6mI=
+
+Name: res/layout-v21/notification_action.xml
+SHA-256-Digest: QiczBtUcHS2pMhFjc2RsI7tDVTQuD/W4ExREoq7PSL4=
+
+Name: res/layout-v21/notification_action_tombstone.xml
+SHA-256-Digest: NS0lV54zyTy+rrgkbxj4GwhIirRjPvDp9CZByIvmsIk=
+
+Name: res/layout-v21/notification_template_custom_big.xml
+SHA-256-Digest: shlMLxFI3EQV88++apEz+1UfLTm0PWQL4N3leNLLgYU=
+
+Name: res/layout-v21/notification_template_icon_group.xml
+SHA-256-Digest: +XahFISwMkl2OM3Cnb7xYtS88Bmw6hELhDPBbj9wKzQ=
+
+Name: res/layout/custom_dialog.xml
+SHA-256-Digest: cvstD+ALEr5NB5FW0po/QW1jWPyLyF1YJWhOtiCUVOo=
+
+Name: res/layout/notification_template_part_chronometer.xml
+SHA-256-Digest: +XNj51MeHdd3SXrdsszHiMdEO/lLHaBqXg1QmiVYNYY=
+
+Name: res/layout/notification_template_part_time.xml
+SHA-256-Digest: kijymcSf6F75iBNkzAj1+vVeYXkOYZ+Q8POrJX1lUQI=
+
+Name: res/mipmap-hdpi-v4/ic_launcher.png
+SHA-256-Digest: 547N+q8CoQwdisGQaw3RSecpVsdOGBnLd4hJsl8tNoI=
+
+Name: res/mipmap-hdpi-v4/launcher_icon.png
+SHA-256-Digest: svjp+WM8P+Is9b1cdKT9KG4ypIUQsdfBb4A6ryAO9k8=
+
+Name: res/mipmap-mdpi-v4/ic_launcher.png
+SHA-256-Digest: zEEkeBklgmIgtBqLaDF34TuxU6d9tL0oZj6GgxN9jeo=
+
+Name: res/mipmap-mdpi-v4/launcher_icon.png
+SHA-256-Digest: Z4lKXwf0c1XKfaJhHT4G5wcpJbB7LoB4ZuRSVDR+Bdc=
+
+Name: res/mipmap-xhdpi-v4/ic_launcher.png
+SHA-256-Digest: E+BNpsweZK3XOLz6y0peunmZltIK6bTwyO0hwuRlDVk=
+
+Name: res/mipmap-xhdpi-v4/launcher_icon.png
+SHA-256-Digest: Z8R2IiGnaIRlaxWUCekyb51DJjFl2IIexohq+T2soco=
+
+Name: res/mipmap-xxhdpi-v4/ic_launcher.png
+SHA-256-Digest: cD44Rej23y1KdNl321OSlegaKolzRc6ZOgOQH+q8gOc=
+
+Name: res/mipmap-xxhdpi-v4/launcher_icon.png
+SHA-256-Digest: Vk9SfqVcRNgHtQk91eN2LZWp1faTUVowJc7bp9bwt3M=
+
+Name: res/mipmap-xxxhdpi-v4/ic_launcher.png
+SHA-256-Digest: KnFdVpFc0wTEb/NKyvJWpkTCTtXJpOLeRt3G0QpfSfQ=
+
+Name: res/mipmap-xxxhdpi-v4/launcher_icon.png
+SHA-256-Digest: hth1jy5AUIDXCOhG5ReeLrwwgc0u4NJ7ZUI8kEpaC+g=
+
+Name: res/raw/firebase_common_keep.xml
+SHA-256-Digest: Pcq/BtYBZ6/MLv0BeuwBxbUzOOYjMQgU6CBHEHrOvNM=
+
+Name: res/xml/splits0.xml
+SHA-256-Digest: hNi4wF5Lf087w+h+UjBxXD1ZtCBx+NWCSFPq37AudOg=
+
+Name: resources.arsc
+SHA-256-Digest: cm3LHJowtj/pabYfOOsGc6AXeiECKlAxN8Qdx21ZNAk=
+
+Name: stamp-cert-sha256
+SHA-256-Digest: HZwqAqk4Fv9ceuZPmq0Cwj3kncUUYg2xp61iTSqDZ5w=
+
+Name: transport-api.properties
+SHA-256-Digest: vvdNI93KAWjYs0wbr9lxFgnnjgBLbUSyS/ESRFuqKiY=
+
+Name: transport-backend-cct.properties
+SHA-256-Digest: r5ljMWMtPTrhFG6Jg3oy66HZs/5Q8SLlkOtzblgdigw=
+
+Name: transport-runtime.properties
+SHA-256-Digest: CS6snarbzLcwI1++pPxq8G4k4x1cYTuS15TRIw4JCW4=
+
+Name: vision-common.properties
+SHA-256-Digest: 662+/Bixn+5x+9mlMs9Gm3ZLexbcQHnFgacLtcOC2qE=
+
+Name: vision-interfaces.properties
+SHA-256-Digest: m2jU5H1fcLiDWQZlbf31wgg2H1uLT13ttV0UXdLUTy4=
+
